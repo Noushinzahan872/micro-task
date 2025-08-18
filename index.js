@@ -684,7 +684,7 @@ app.get("/admin/tasks", async (req, res) => {
   }
 });
 
-// admin stats
+// admin stat
 app.get('/admin-stats', async (req, res) => {
   try {
     const users = await db.collection('users').find().toArray();
